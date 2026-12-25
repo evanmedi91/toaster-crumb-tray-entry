@@ -16,3 +16,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# The line above is the whole entry; the program writes it verbatim.
